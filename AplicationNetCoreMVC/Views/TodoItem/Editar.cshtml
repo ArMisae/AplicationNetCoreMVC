@@ -1,0 +1,25 @@
+﻿@model TodoItemModel
+
+<div class="card">
+    <div class="card-header">
+        Editar
+    </div>
+    <div class="card-body">
+
+        <form asp-action="Editar" asp-controller="TodoItem" method="post">
+
+            <input asp-for="Id" type="hidden" class="form-control">
+            <div class="mb-3">
+                <label for="nombreInput" class="form-label">Nombre</label>
+                <input asp-for="Name" type="text" class="form-control" id="nombreInput" aria-describedby="">
+            </div>
+            <div class="mb-3 form-check">
+                <input asp-for="IsComplete" type="checkbox" class="form-check-input" id="exampleCheck1">
+                <label class="form-check-label" for="exampleCheck1">Está completo</label>
+            </div>
+            <button type="submit" class="btn btn-primary">Actualizar</button>
+            <a asp-action="Listar" asp-controller="TodoItem" class="btn btn-warning">Volver a la lista</a>
+        </form>
+
+    </div>
+</div>
